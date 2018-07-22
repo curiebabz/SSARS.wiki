@@ -1,0 +1,1 @@
+Use either a dedicated instance or a dedicated server; the latter being the recommended approach. The most important thing is that there is enough storage to accommodate restore of the biggest database.
